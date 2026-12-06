@@ -1,0 +1,4 @@
+1001;Carlos Silva;12345678900;Rua das Flores, 100
+1002;Maria Souza;98765432100;Rua Central, 200
+1003;Pedro Santos;45678912300;Avenida Brasil, 300
+1004;Lucas Nicodemos;00988767754;Rua Pernicopapo,400
