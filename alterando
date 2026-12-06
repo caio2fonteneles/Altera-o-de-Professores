@@ -1,0 +1,24 @@
+
+<?php
+$matricula = $_POST["matricula"];
+$nome = $_POST["nome"];
+$cpf = $_POST["cpf"];
+$endereco = $_POST["endereco"];
+
+$professores = file("professores.txt");
+$novo = "";
+
+foreach ($professores as $linha) {
+    $dados = explode(";", trim($linha));
+
+    if ($dados[0] == $matricula) {
+        $novo .= "$matricula;$nome;$cpf;$endereco\n";
+    } else {
+        $novo .= $linha;
+    }
+}
+
+file_put_contents("professores.txt", $novo);
+
+header("Location: listar_professores.php");
+?>
