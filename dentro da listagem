@@ -1,0 +1,3 @@
+<a href="alterar_professor_form.php?matricula=<?= $dados[0] ?>">
+    <button>Alterar</button>
+</a>
